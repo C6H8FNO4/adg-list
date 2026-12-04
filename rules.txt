@@ -1,9 +1,9 @@
 !
 ! Title: Custom AdGuard DNS filter
-! Description: Generated automatically. Version: 0.0.3 Time: 2026-12-03T09:58:21Z
+! Description: Generated automatically. Version: 0.0.3 Time: 2026-12-04T07:05:10Z
 ! Version: 0.0.3
 ! Homepage: https://github.com/C6H8FNO4/adg-list
-! Last modified: 2026-12-03T09:58:21Z
+! Last modified: 2026-12-04T07:05:10Z
 !
 ! Compiled by @adg-list v0.0.3
 !
